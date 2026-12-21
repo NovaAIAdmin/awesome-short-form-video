@@ -63,6 +63,7 @@ Formats that require no camera: narrated scripts over stock or gameplay footage.
 - [Crayo](https://crayo.ai/) — Faceless shorts generation aimed at the
   Reddit-story and brainrot formats.
 - [Fliki](https://fliki.ai/) — Text-to-video with a large voice library.
+- [Maestro](https://studio.acedata.cloud/maestro) — Produces short videos from a brief with narration and captions through a metered Ace Data Cloud service.
 - [Pictory](https://pictory.ai/) — Article- and script-to-video.
 - [Coqui TTS](https://github.com/coqui-ai/TTS) — Open-source text-to-speech, if
   you'd rather run voice generation yourself.
