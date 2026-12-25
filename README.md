@@ -129,6 +129,7 @@ Building your own pipeline? These are the load-bearing pieces.
 - [MediaPipe](https://github.com/google-ai-edge/mediapipe) — face detection for
   speaker-tracking crops.
 - [Remotion](https://www.remotion.dev/) — programmatic caption and overlay rendering.
+- [Shine-audience-lab](https://github.com/shine9527-hash/Shine-audience-lab) — local Python and FFmpeg tool for short-video 0–5s A/B opening comparison, causal prefix retention X-Ray, and 24–25h swipe-away calibration.
 - [yt-dlp](https://github.com/yt-dlp/yt-dlp) — fetching source video (respect the
   source platform's terms).
 
