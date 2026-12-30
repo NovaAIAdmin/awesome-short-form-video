@@ -53,6 +53,7 @@ Tools that take a long video and automatically produce short vertical clips.
 - [WhisperX](https://github.com/m-bain/whisperX) — Whisper with accurate
   word-level timestamps and speaker diarization. The practical choice if you're
   building captioning yourself.
+- [TranscriptWorks](https://transcriptworks.com/auto-subtitle-generator) — Free automatic subtitle generator with no sign-up; download SRT or VTT.
 
 ## Faceless and text-to-video
 
