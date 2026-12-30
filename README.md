@@ -69,6 +69,10 @@ Formats that require no camera: narrated scripts over stock or gameplay footage.
 - [Piper](https://github.com/rhasspy/piper) — Fast local neural TTS; good enough
   for narration and runs on modest hardware.
 
+## Photo-to-video
+
+- [LobbyClip](https://www.lobbyclip.com/) — Animate two photos of consenting adults or pets into short hotel-lobby duo clips with vertical MP4 export.
+
 ## Editors
 
 - [CapCut](https://www.capcut.com/) — The default free editor for short-form.
